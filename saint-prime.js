@@ -1,5 +1,5 @@
 /**
- * SAINT PRIME — CORE INTELLIGENCE ENGINE v1.2
+ * SAINT PRIME - CORE INTELLIGENCE ENGINE v1.2
  * Hand tracking, Gesture recognition, and UI Logic
  */
 
